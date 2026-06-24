@@ -1,0 +1,34 @@
+==================================================
+SerenityAI Mood Classifier — XGBoost Training Report (No Weather)
+==================================================
+
+Classifier: XGBoost (default params)
+
+── Cross-Validation ──
+  CV Accuracy:  0.5569
+  CV F1 (weighted): 0.5485
+
+── Test Set ──
+  Accuracy:           0.5067
+  F1 (weighted):      0.5037
+  F1 (macro):         0.4934
+  Precision (weighted): 0.5082
+  Recall (weighted):  0.5067
+  Log-loss:           1.4329
+
+── Per-Class Report ──
+              precision    recall  f1-score   support
+
+        Calm      0.506     0.575     0.538      1668
+     Anxious      0.498     0.425     0.458      1278
+   LowEnergy      0.546     0.375     0.445       874
+     Focused      0.577     0.540     0.558      1834
+    Elevated      0.562     0.626     0.593      1864
+ Overwhelmed      0.419     0.564     0.481       911
+     Neutral      0.406     0.360     0.381      1571
+
+    accuracy                          0.507     10000
+   macro avg      0.502     0.495     0.493     10000
+weighted avg      0.508     0.507     0.504     10000
+
+==================================================

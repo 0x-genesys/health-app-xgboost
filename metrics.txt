@@ -1,0 +1,34 @@
+==================================================
+SerenityAI Mood Classifier — Training Report
+==================================================
+
+Classifier: RandomForest (200 trees, max_depth=20, balanced)
+
+── Cross-Validation ──
+  CV Accuracy:  0.5562
+  CV F1 (weighted): 0.5572
+
+── Test Set ──
+  Accuracy:           0.5058
+  F1 (weighted):      0.5046
+  F1 (macro):         0.4969
+  Precision (weighted): 0.5123
+  Recall (weighted):  0.5058
+  Log-loss:           1.3857
+
+── Per-Class Report ──
+              precision    recall  f1-score   support
+
+        Calm      0.491     0.598     0.539      1748
+     Anxious      0.445     0.480     0.462      1320
+   LowEnergy      0.462     0.494     0.478       905
+     Focused      0.583     0.571     0.577      1834
+    Elevated      0.635     0.481     0.548      1716
+ Overwhelmed      0.444     0.550     0.491      1050
+     Neutral      0.444     0.337     0.383      1427
+
+    accuracy                          0.506     10000
+   macro avg      0.501     0.502     0.497     10000
+weighted avg      0.512     0.506     0.505     10000
+
+==================================================
